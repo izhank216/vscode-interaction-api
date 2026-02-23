@@ -52,24 +52,24 @@
   integrity sha512-DerV0BbSzt87TbrqmZ7lRDIYaMiqvP8tmJTzW2p49ZBVtGUnGAu2RGQd1Wv4XMzEVUpaHbsemVM5nfuQJj7H6w==
 
 "@vscode-logging/logger@latest":
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/@vscode-logging/logger/-/logger-2.0.0.tgz#4cb9802b7d44acc7e17c42b33f92b0ed4ea16b25"
-  integrity sha512-m5AsHLqNyC8OYmpXf4bA5Hm2gSrJcc2L7KUfA8wMH/GFDexeNSTi/O6rDdWFawxLZg3uQGETDx8xyMfMqCDp+w==
+  version "2.0.8"
+  resolved "https://registry.yarnpkg.com/@vscode-logging/logger/-/logger-2.0.8.tgz#1aed9d4ce9f4ea5008a6761d23ac56fa51ce4188"
+  integrity sha512-R0I+vypChbxUQLzDJZYEpOpwR5qc1F/5GJ3WVgTP34206ixG6BCn5bz3mNYY9v58yt0Nd8X4deR0GVMWrYCuUg==
   dependencies:
-    "@vscode-logging/types" "^2.0.0"
+    "@vscode-logging/types" "^2.0.8"
     fast-safe-stringify "2.1.1"
     fs-extra "11.2.0"
-    lodash "4.17.21"
+    lodash "4.17.23"
     stacktrace-js "2.0.2"
     streamroller "3.1.5"
     triple-beam "1.4.1"
     winston "3.11.0"
     winston-transport "4.6.0"
 
-"@vscode-logging/types@^2.0.0":
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/@vscode-logging/types/-/types-2.0.0.tgz#0cce9d0a3700e96ffbaaa31de0d764d9f7a22dba"
-  integrity sha512-P42r5SPYeJKgMDYb5Ez9rjPlpnGEZ1eDFVjT0azxueaJ65iE259hpROmvSPUd80HAALn9/59L+CgcGLmwZcCmg==
+"@vscode-logging/types@^2.0.8":
+  version "2.0.8"
+  resolved "https://registry.yarnpkg.com/@vscode-logging/types/-/types-2.0.8.tgz#ae73f7108a4bc08c8b878610386f88bcbf9143ba"
+  integrity sha512-9mc5+Iob1BqJ00QExLwdz4+w0A1odSYjvzpKYfP0lVzr7Tdf4iWGspLADyTSC7DtJVQQ+tu411cBju+cYJxE/g==
 
 "@vscode/copilot-api@latest":
   version "0.2.8"
@@ -213,10 +213,10 @@ kuler@^2.0.0:
   resolved "https://registry.yarnpkg.com/kuler/-/kuler-2.0.0.tgz#e2c570a3800388fb44407e851531c1d670b061b3"
   integrity sha512-Xq9nH7KlWZmXAtodXDDRE7vs6DU1gTU8zYDHDiWLSip45Egwq3plLHzPn27NgvzL2r1LMPC1vdqh98sQxtqj4A==
 
-lodash@4.17.21:
-  version "4.17.21"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+lodash@4.17.23:
+  version "4.17.23"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.23.tgz#f113b0378386103be4f6893388c73d0bde7f2c5a"
+  integrity sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==
 
 logform@^2.3.2, logform@^2.4.0, logform@^2.7.0:
   version "2.7.0"
